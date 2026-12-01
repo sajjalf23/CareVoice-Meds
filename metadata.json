@@ -1,0 +1,6 @@
+{
+  "name": "CareVoice Meds — Elderly Medication Reminder",
+  "description": "WCAG AAA accessible, large-touch, voice-first medication reminder application for elderly users and caregivers.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
