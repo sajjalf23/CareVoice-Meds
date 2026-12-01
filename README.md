@@ -2,8 +2,7 @@
 
 https://pucit-team-vocalai-bse53.atlassian.net/jira/software/projects/MVOICEC/boards/69/timeline
 
-https://www.figma.com/proto/aTVxkCEYqeMzfTk9yMmt4L/MED_VOICE_CARE?node-id=0-1&t=HqTMO4zDyjpuIUhk-1
-
+https://www.figma.com/proto/aTVxkCEYqeMzfTk9yMmt4L/MED_VOICE_CARE?node-id=13-2&t=H7ldv0gbbQwK3Q8c-1&starting-point-node-id=13%3A2
 
 
 **Project 15: Elderly Medication Reminder App with Large-Touch, Voice-First Design (WCAG AAA)**
