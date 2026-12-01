@@ -2,7 +2,7 @@
 
 https://pucit-team-vocalai-bse53.atlassian.net/jira/software/projects/MVOICEC/boards/69/timeline
 
-https://www.figma.com/design/aTVxkCEYqeMzfTk9yMmt4L/MED_VOICE_CARE?node-id=0-1&t=0r5nYVte8bgmlnAo-1
+https://www.figma.com/proto/aTVxkCEYqeMzfTk9yMmt4L/MED_VOICE_CARE?node-id=0-1&t=HqTMO4zDyjpuIUhk-1
 
 
 
