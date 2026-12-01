@@ -1,8 +1,6 @@
 # CareVoice Meds — Elderly Medication Reminder App
 
-
-https://pucit-team-vocalai-bse53.atlassian.net/jira/software/projects/MVOICEC/boards/69/backlog?atlOrigin=eyJpIjoiODYyMjc1ZTA1ZmE3NGZjNGFkOWUzN2ZkMmNjNGI0MGYiLCJwIjoiaiJ9
-
+https://pucit-team-vocalai-bse53.atlassian.net/jira/software/projects/MVOICEC/boards/69/timeline
 
 **Project 15: Elderly Medication Reminder App with Large-Touch, Voice-First Design (WCAG AAA)**
 
