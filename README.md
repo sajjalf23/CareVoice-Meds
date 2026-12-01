@@ -1,5 +1,9 @@
 # CareVoice Meds — Elderly Medication Reminder App
 
+
+https://pucit-team-vocalai-bse53.atlassian.net/jira/software/projects/MVOICEC/boards/69/backlog?atlOrigin=eyJpIjoiODYyMjc1ZTA1ZmE3NGZjNGFkOWUzN2ZkMmNjNGI0MGYiLCJwIjoiaiJ9
+
+
 **Project 15: Elderly Medication Reminder App with Large-Touch, Voice-First Design (WCAG AAA)**
 
 CareVoice Meds is a dual-platform medication adherence system built for older adults and their family caregivers. It pairs an ultra-accessible, distraction-free elderly patient interface with an automated caregiver monitoring dashboard—implemented both as a live **React / TypeScript / Tailwind CSS** web application and a complete runnable **Flutter** Android/iOS codebase (`flutter/lib/main.dart`).
